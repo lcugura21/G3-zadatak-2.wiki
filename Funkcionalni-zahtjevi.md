@@ -1,4 +1,5 @@
 |Identifikator|FZ01|Upute
+|-----------|---------|----|
 |Zahtjev|Prijava postojećih korisnika|
 |Obrazloženje|Prijava profesora ključna je funkcionalnost programskog rješenja, bez prijave nemoguće je evidentirati studente i pratiti njihov rad na kolegiju.
 |Način provjere|Prilikom svake prijave vrši se provjera ispravnosti unesenih podataka
