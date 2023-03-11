@@ -6,4 +6,4 @@
 |Izvor/porijeklo|Korisnički zahtjev i njegova specifikacija
 
 |Identifikator|FZ - 1|Upute
-|----|---------------|-----
+|Zahtjev|---------------|-----
