@@ -1,9 +1,9 @@
 |Rbr.|Naziv poglavlja|Upute
 |----|---------------|-----
 |2.|Općeniti opis|
-|2.1.|Perspektiva proizvoda|Programsko rješenje trebalo bi biti integrirano s postojećim sustavom za evidenciju studenata. Unutar novog programskog rješenja postojala bi integrirana baza podataka studenata koji su upisali kolegij. Kako bi se lakše evidentirali konačni rezultati tih studenata, programsko rješenje sadržavat će integrirane tablice za ocjenjivanje studenata, ovime bi se proces ocjenjivanja studenata automatizirao. Pristup podacima u slučaju iznimki ili ekstremnih slučajeva, odnosno pravo izmjene podataka imali bi isključivo nadređeni na fakultetu. Za ovaj poduhvat koristili bi se DBMS MySQL, OS Windows i Visual Studio Code.
-|2.2.|Funkcije proizvoda|Funkcije proizvoda orijentirane su na potrebe profesora: - Pristup profilima studenata, vrednovanje studenata, automatizirano ocjenjivanje, mogućnost izmjene podataka 
-|2.3.|Karakteristike korisnika|
-|2.4.|Ograničenja|
-|2.5.|Pretpostavke i ovisnost|
-|2.6.|Ostalo|
+|2.1.|Perspektiva proizvoda|Programsko rješenje trebalo bi biti integrirano s postojećim sustavom za evidenciju studenata te bi bilo posvećeno profesorima / asistentima. Unutar novog programskog rješenja postojala bi integrirana baza podataka studenata koji su upisali kolegij. Kako bi se lakše evidentirali konačni rezultati tih studenata, programsko rješenje sadržavat će integrirane tablice za ocjenjivanje studenata, ovime bi se proces ocjenjivanja studenata automatizirao. Pristup podacima u slučaju iznimki ili ekstremnih slučajeva, odnosno pravo izmjene podataka imali bi profesori i ostali nadređeni na fakultetu. Za ovaj poduhvat koristili bi se DBMS MySQL, OS Windows i Visual Studio Code.
+|2.2.|Funkcije proizvoda|Funkcije proizvoda orijentirane su na potrebe profesora: prijava, pristup profilima studenata, vrednovanje studenata, automatizirano ocjenjivanje, mogućnost izmjene podataka 
+|2.3.|Karakteristike korisnika|Ovo je programsko rješenje u potpunosti orijentirano na potrebe profesora / asistenta, softver bi bio korišten za evidentiranje studenata i efektivno praćenje njihovog rada
+|2.4.|Ograničenja|Profesori jednog kolegija nemaju pristup podacima istog studenta iz drugog kolegija, ograničeni su na podatke studenta s isključivo njihovog kolegija. Osim toga, zahtjevi opće uredbe o zaštiti podataka (GDPR-a) bi apsolutno trebali biti ispoštovani.
+|2.5.|Pretpostavke i ovisnost|U slučaju izmjene zakonske regulative potrebno je prilagoditi sustav novonastalim zakonima. Ukoliko se pojave nove potrebe korisnika (profesora) potrebno je ažurno reagirati te prilagoditi sustav s obzirom na nove zahtjeve.
+|2.6.|Ostalo|Trenutno ne postoje novi aspketi, sve je obuhvaćeno.
