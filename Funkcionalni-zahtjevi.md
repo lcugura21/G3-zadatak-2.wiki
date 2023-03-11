@@ -53,3 +53,6 @@
 |Način provjere|Algoritam za provjeru valjanosti odabranih parametara za izvještaj
 |Prioritet [1-5]|3
 |Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
+
+# **Dinamika realizacije zahtjeva**
+Svi gore navedeni funkcionalni zahtjevi biti će realizirani u inicijalnoj verziji programskog rješenja osim posljednjeg (FZ07 - Programsko rješenje omogućit će statistički izvještaj na kraju semestra), potrebne su dorade navedenog algoritma.
