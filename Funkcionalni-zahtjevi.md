@@ -5,3 +5,11 @@
 |Način provjere|Prilikom svake prijave vrši se provjera ispravnosti unesenih podataka
 |Prioritet [1-5]|1
 |Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
+
+|Identifikator|FZ02|
+|-----------|---------|
+|Zahtjev|Pristup profilu studenta|
+|Obrazloženje|Kako bi profesori mogli bodovati studente po definiranim kriterijima moraju imati pristup njihovom profilu
+|Način provjere|Unosom svake bilješke ili dobivenih bodova prikazuje se obavijest o uspješnom unosu u bazu podataka
+|Prioritet [1-5]|2
+|Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
