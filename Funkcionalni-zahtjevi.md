@@ -5,5 +5,5 @@
 |Prioritet [1-5]|1
 |Izvor/porijeklo|Korisnički zahtjev i njegova specifikacija
 
-|Rbr.|FZ - 1|Upute
+|Identifikator|FZ - 1|Upute
 |----|---------------|-----
