@@ -1,6 +1,6 @@
 |Rbr.|Naziv poglavlja|Upute
 |----|---------------|-----
-|Zahtjev|Općeniti opis|
+|Zahtjev|Prijava postojećih korisnika|
 |Obrazloženje|Perspektiva proizvoda|Programsko rješenje trebalo bi biti integrirano s postojećim sustavom za evidenciju studenata te bi bilo posvećeno profesorima / asistentima. Unutar novog programskog rješenja postojala bi integrirana baza podataka studenata koji su upisali kolegij. Kako bi se lakše evidentirali konačni rezultati tih studenata, programsko rješenje sadržavat će integrirane tablice za ocjenjivanje studenata, ovime bi se proces ocjenjivanja studenata automatizirao. Pristup podacima u slučaju iznimki ili ekstremnih slučajeva, odnosno pravo izmjene podataka imali bi profesori i ostali nadređeni na kolegiju. Za ovaj poduhvat koristili bi se DBMS MySQL, OS Windows i Visual Studio Code.
 |2.2.|Funkcije proizvoda|Funkcije proizvoda orijentirane su na potrebe profesora: prijava, pristup profilima studenata, vrednovanje studenata, automatizirano ocjenjivanje, mogućnost izmjene podataka 
 |2.3.|Karakteristike korisnika|Ovo je programsko rješenje u potpunosti orijentirano na potrebe profesora / asistenta, softver bi bio korišten za evidentiranje studenata i efektivno praćenje njihovog rada
