@@ -45,3 +45,11 @@
 |Način provjere|Revizija podataka na profilu studenta nakon izvršenja izmjene pogrešnih podataka
 |Prioritet [1-5]|2
 |Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
+
+|Identifikator|FZ07|
+|-----------|---------|
+|Zahtjev|Programsko rješenje omogućit će statistički izvještaj na kraju semestra|
+|Obrazloženje|Statističkim podacima i izvještajima na temelju istih, otkriva se potpuno nova sfera praćenja učinaka profesora, kao i samih studenata i njihove uspješnosti
+|Način provjere|Algoritam za provjeru valjanosti odabranih parametara za izvještaj
+|Prioritet [1-5]|3
+|Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
