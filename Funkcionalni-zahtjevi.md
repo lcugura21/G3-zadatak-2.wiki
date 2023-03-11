@@ -5,4 +5,4 @@
 |Prioritet [1-5]|1
 |Izvor/porijeklo|Korisnički zahtjev i njegova specifikacija
 
-|Identifikator|FZ - 1
+|Identifikator|FZ - 1| NIS |
