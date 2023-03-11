@@ -5,5 +5,5 @@
 |Prioritet [1-5]|1
 |Izvor/porijeklo|Korisnički zahtjev i njegova specifikacija
 
-|Rbr.|Naziv poglavlja|Upute
+|Identifikator|Naziv poglavlja|Upute
 |----|---------------|-----
