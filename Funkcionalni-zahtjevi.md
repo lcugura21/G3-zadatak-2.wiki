@@ -4,3 +4,6 @@
 |Način provjere|Prilikom svake prijave vrši se provjera ispravnosti unesenih podataka
 |Prioritet [1-5]|1
 |Izvor/porijeklo|Korisnički zahtjev i njegova specifikacija
+
+|Rbr.|Naziv poglavlja|Upute
+|----|---------------|-----
