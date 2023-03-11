@@ -29,3 +29,12 @@
 |Način provjere|Prilikom prijave vrši se provjera ispravnosti unesenih podataka, ukoliko je profesor izbrisan iz baze, njegovi podaci neće biti autentični
 |Prioritet [1-5]|4
 |Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
+
+|Identifikator|FZ05|
+|-----------|---------|
+|Zahtjev|Programsko rješenje omogućit će brisanje studenta iz sustava|
+|Obrazloženje|Ukoliko iz bilo kojeg razloga student izgubi pravo sudjelovanja na određenom kolegiju, potrebno je obrisati studenta iz baze podataka
+|Način provjere|Prilikom pretrage profila vrši se filtracija studenata, ukoliko je student izbrisan iz baze, njegovi podaci neće biti dostupni
+|Prioritet [1-5]|4
+|Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
+
