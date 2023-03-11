@@ -48,7 +48,7 @@
 
 |Identifikator|FZ07|
 |-----------|---------|
-|Zahtjev|Programsko rješenje omogućit će statistički izvješće na kraju semestra|
+|Zahtjev|Programsko rješenje omogućit će statističko izvješće na kraju semestra|
 |Obrazloženje|Statističkim podacima i izvješćem na temelju istih, otkriva se potpuno nova sfera praćenja učinaka profesora, kao i samih studenata i njihove uspješnosti
 |Način provjere|Algoritam za provjeru valjanosti odabranih parametara za izvještaj
 |Prioritet [1-5]|3
