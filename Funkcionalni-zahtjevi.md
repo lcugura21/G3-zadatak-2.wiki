@@ -38,3 +38,10 @@
 |Prioritet [1-5]|4
 |Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
 
+|Identifikator|FZ06|
+|-----------|---------|
+|Zahtjev|Programsko rješenje omogućit će izmjenu unesenih podataka|
+|Obrazloženje|Ukoliko dođe do pogreške prilikom unosa bodova / pluseva / bilješki određenom studentu, potrebna je mogućnost ispravka te pogreške
+|Način provjere|Revizija podataka na profilu studenta nakon izvršenja izmjene pogrešnih podataka
+|Prioritet [1-5]|2
+|Izvor / porijeklo|Korisnički zahtjev i njegova specifikacija
